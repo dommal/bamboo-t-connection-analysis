@@ -1,40 +1,7 @@
 # Bamboo T-connection analysis
 
-This repository-style layout splits the original monolithic analysis script into a clean, recruiter-friendly pipeline focused on:
-- reproducible data loading and feature engineering
-- analytical model comparison
-- data-driven regression modelling
-- dimensional analysis
-- characteristic design checks
-- load-displacement post-processing
+This repo contains analysis of a typical bamboo connection pull-in capacity 
 
-## Folder layout
-
-```text
-/home/dommal/T-connection bamboo
-├── config.py
-├── data_loader.py
-├── theory_models.py
-├── regression_models.py
-├── dimensional_analysis.py
-├── characteristic_models.py
-├── load_displacement.py
-├── reporting.py
-├── run_pipeline.py
-├── requirements.txt
-├── data/
-│   ├── DM Summary.xlsx
-│   ├── Batch 1-3.csv
-│   ├── Batch 4.csv
-│   ├── Batch 5.csv
-│   ├── Batch 6.csv
-│   └── Batch 7.csv
-└── results/
-    ├── executive_summary.md
-    ├── pipeline_manifest.csv
-    ├── tables/
-    └── figures/
-```
 
 ## Recommended run order
 
@@ -56,14 +23,8 @@ Internally, the pipeline is organised as:
 ## Why this structure presents better on GitHub
 
 - each script has a single responsibility
-- `run_pipeline.py` shows the full end-to-end workflow clearly
-- summary CSVs in `results/tables/` make the project easy to review without rerunning code
-- saved figures in `results/figures/` make the modelling results skimmable for recruiters
-- the modular layout is easier to test, extend, and discuss in interviews
+- `run_pipeline.py` shows the full end-to-end workflow
+- summary CSVs in `results/tables/` 
 
-## Notes
 
-- The code uses the exact base paths you requested:
-  - data: `/home/dommal/T-connection bamboo/data`
-  - results: `/home/dommal/T-connection bamboo/results`
-- In this environment the raw data files were not available, so the pipeline was structured and validated syntactically, but numeric results will only be produced when you run it in your WSL setup with the real data files present.
+
