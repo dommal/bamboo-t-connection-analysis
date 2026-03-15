@@ -1,0 +1,14 @@
+output_type,file_name,description
+table,data_overview.csv,Basic descriptive statistics for the cleaned dataset
+table,theory_model_summary.csv,Model metrics for NS and EW analytical predictions
+table,theory_alpha_search.csv,Best alpha values from the grid search
+table,regression_model_summary.csv,Comparison of candidate power-law regressions
+table,dimensional_analysis_summary.csv,Performance of pi-group equations
+table,characteristic_model_summary.csv,Characteristic model conservatism and fit metrics
+table,load_displacement_summary.csv,Curve-level features extracted from batch CSVs
+figure,theory_ns_pred_vs_obs.png,Observed vs predicted scatter for NS theory model
+figure,theory_ew_pred_vs_obs.png,Observed vs predicted scatter for EW theory model
+figure,regression_best_pred_vs_obs.png,Observed vs predicted scatter for the best regression model
+figure,dimensional_best_pred_vs_obs.png,Observed vs predicted scatter for the best dimensional model
+figure,load_displacement_overlay.png,Overlay of normalised load-displacement curves
+report,executive_summary.md,Markdown summary for quick review on GitHub

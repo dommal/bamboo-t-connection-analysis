@@ -1,0 +1,8 @@
+step_order,script,purpose,primary_outputs
+1,data_loader.py,Load workbook and engineer features,data_overview.csv
+2,theory_models.py,Fit NS and EW analytical models,theory_model_summary.csv; theory_alpha_search.csv
+3,regression_models.py,Fit and compare power-law regressions,regression_model_summary.csv
+4,dimensional_analysis.py,Build pi-group models,dimensional_analysis_summary.csv
+5,characteristic_models.py,Generate conservative design-oriented predictions,characteristic_model_summary.csv
+6,load_displacement.py,Summarise normalised load-displacement curves,load_displacement_summary.csv
+7,reporting.py,Write markdown summary and manifest,executive_summary.md; pipeline_manifest.csv
