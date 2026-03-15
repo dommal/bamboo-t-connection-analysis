@@ -18,9 +18,7 @@ Internally, the pipeline is organised as:
 4. `dimensional_analysis.py` – fits pi-group models
 5. `characteristic_models.py` – builds lower-bound / characteristic predictions
 6. `load_displacement.py` – summarises normalised load-displacement curves
-7. `reporting.py` – writes CSV tables and a markdown summary for GitHub
-
-## Why this structure presents better on GitHub
+7. `reporting.py` – writes CSV tables and a markdown summary
 
 - each script has a single responsibility
 - `run_pipeline.py` shows the full end-to-end workflow
